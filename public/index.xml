@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WIP Portfolio</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on WIP Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 28 Jan 2026 00:58:20 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About Me</title>
+      <link>http://localhost:1313/posts/about-me/</link>
+      <pubDate>Wed, 28 Jan 2026 00:58:20 -0500</pubDate>
+      <guid>http://localhost:1313/posts/about-me/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Featured Projects</title>
+      <link>http://localhost:1313/posts/featured-projects/</link>
+      <pubDate>Wed, 28 Jan 2026 00:58:13 -0500</pubDate>
+      <guid>http://localhost:1313/posts/featured-projects/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>More Projects</title>
+      <link>http://localhost:1313/posts/more-projects/</link>
+      <pubDate>Wed, 28 Jan 2026 00:57:57 -0500</pubDate>
+      <guid>http://localhost:1313/posts/more-projects/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Resume</title>
+      <link>http://localhost:1313/posts/resume/</link>
+      <pubDate>Wed, 28 Jan 2026 00:57:47 -0500</pubDate>
+      <guid>http://localhost:1313/posts/resume/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Contacts</title>
+      <link>http://localhost:1313/posts/contacts/</link>
+      <pubDate>Wed, 28 Jan 2026 00:54:06 -0500</pubDate>
+      <guid>http://localhost:1313/posts/contacts/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

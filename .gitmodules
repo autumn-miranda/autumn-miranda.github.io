@@ -1,0 +1,9 @@
+[submodule "themes/anke"]
+	path = themes/anke
+	url = https://github.com/theNewDynamic/gohugo-theme-ananke.git
+[submodule "themes/anankke"]
+	path = themes/anankke
+	url = https://github.com/theNewDynamic/gohugo-theme-ananke.git
+[submodule "themes/ananke"]
+	path = themes/ananke
+	url = https://github.com/theNewDynamic/gohugo-theme-ananke.git
